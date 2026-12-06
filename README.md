@@ -1,6 +1,10 @@
 dsa-practice
 
 Daily LeetCode practice, one problem at a time.
+
+CURRENT STATS: 
+RATING 1400
+QUESTIONS SOLVED : 107
 ===
 
 # 
