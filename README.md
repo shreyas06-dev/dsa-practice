@@ -3,8 +3,8 @@ dsa-practice
 Daily LeetCode practice, one problem at a time.
 
 CURRENT STATS: 
-RATING 1380
-QUESTIONS SOLVED : 108
+RATING 1316
+QUESTIONS SOLVED : 110
 ===
 
 # 
